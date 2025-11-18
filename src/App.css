@@ -1,0 +1,75 @@
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.App {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000; /* nền cho dễ nhìn */
+}
+
+/* Giữ cho màn start screen luôn căn giữa */
+.start-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* Overlay căn giữa theo mọi tỷ lệ */
+.start-screen-overlay {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* Tự động scale hình title theo màn hình */
+.game-title-image {
+  max-width: 80vw;
+  max-height: 30vh;
+  height: auto;
+  margin-bottom: 5vh;
+  object-fit: contain;
+}
+
+/* Tự động scale nút Play */
+.play-button-image {
+  max-width: 30vw;
+  max-height: 15vh;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  object-fit: contain;
+}
+
+.play-button-image:hover {
+  transform: scale(1.05);
+}
+
+.play-button-image:active {
+  transform: scale(0.98);
+}
+
+/* Container game chính */
+.game-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
